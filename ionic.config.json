@@ -1,0 +1,7 @@
+{
+  "name": "appGastros",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}

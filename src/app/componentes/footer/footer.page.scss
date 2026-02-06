@@ -1,0 +1,28 @@
+.divLogos {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: white;
+    min-height: 50px; // 👈 REDUCE ALTURA
+    padding: 10px 0; // 👈 Menos padding
+}
+
+ion-footer {
+    border-top: 2px solid #F58DA6;
+    box-shadow: none;
+    background: white !important;
+    min-height: 50px; // 👈 REDUCE ALTURA
+
+    ion-toolbar {
+        --background: #ffffff;
+        --min-height: 50px; // 👈 REDUCE ALTURA
+        min-height: 50px;
+        --padding-top: 0;
+        --padding-bottom: 0;
+    }
+}
+
+.logos {
+    width: 60%; // 👈 Logo más pequeño
+    max-height: 30px; // 👈 Altura máxima
+}

@@ -1,0 +1,133 @@
+<ion-header [translucent]="false">
+
+  <app-header></app-header>
+
+</ion-header>
+<ion-content [fullscreen]="false">
+  <div class="swiper_home">
+    <swiper-container #swiper init="false">
+      <swiper-slide *ngFor="let img of images">
+        <img [src]="img" alt="Slide" />
+      </swiper-slide>
+    </swiper-container>
+  </div>
+
+  <ion-grid class="card_home_grid" [fixed]="true">
+    <ion-row class="ion-justify-content-center cards_row">
+      <ion-col size="6">
+        <ion-card class="card_home_secundary">
+          <div class="card-top">
+            <div class="arrow-box">
+              <ion-icon name="arrow-forward-outline"></ion-icon>
+            </div>
+          </div>
+          <div class="image-container">
+            <img alt="Medicamentos" src="assets/images/medicamentos.svg" />
+          </div>
+          <ion-card-header>
+            <ion-card-title>Medicamentos</ion-card-title>
+          </ion-card-header>
+        </ion-card>
+      </ion-col>
+
+
+      <ion-col size="6">
+        <ion-card class="card_home_secundary">
+          <div class="card-top">
+            <div class="arrow-box">
+              <ion-icon name="arrow-forward-outline"></ion-icon>
+            </div>
+          </div>
+          <div class="image-container">
+            <img alt="Gastrodata" src="assets/images/gastrodata.svg" />
+          </div>
+          <ion-card-header>
+            <ion-card-title>Gastrodata</ion-card-title>
+          </ion-card-header>
+        </ion-card>
+      </ion-col>
+    </ion-row>
+  </ion-grid>
+
+  <ion-grid class="card_home_contenido_grid">
+    <ion-row>
+      <ion-col class="title_section_gastro" size="12">
+        <ion-card-header class="titulo_home">
+          <ion-card-title>
+            <p>Contenido</p>
+          </ion-card-title>
+        </ion-card-header>
+      </ion-col>
+    </ion-row>
+    <ion-row class="btns_gastro">
+      <ion-col size="6" size-md="3">
+        <ion-card class="card_home_contenido">
+          <div class="card-top">
+            <div class="arrow-box">
+              <ion-icon name="arrow-forward-outline"></ion-icon>
+            </div>
+          </div>
+          <div class="image-container">
+            <img alt="Interacciones" src="assets/images/gastro_atlas.svg" />
+          </div>
+          <ion-card-header>
+            <ion-card-title>Atlas</ion-card-title>
+          </ion-card-header>
+        </ion-card>
+      </ion-col>
+      <ion-col size="6" size-md="3">
+        <ion-card class="card_home_contenido_secundary">
+          <div class="card-top">
+            <div class="arrow-box">
+              <ion-icon name="arrow-forward-outline"></ion-icon>
+            </div>
+          </div>
+          <div class="image-container">
+            <img alt="Interacciones" src="assets/images/gastro_C_clinicos.svg" />
+          </div>
+          <ion-card-header>
+            <ion-card-title>Casos Clínicos</ion-card-title>
+          </ion-card-header>
+        </ion-card>
+      </ion-col>
+      <ion-col size="6" size-md="3">
+        <ion-card class="card_home_contenido_secundary">
+          <div class="card-top">
+            <div class="arrow-box">
+              <ion-icon name="arrow-forward-outline"></ion-icon>
+            </div>
+          </div>
+          <div class="image-container">
+            <img alt="Interacciones" src="assets/images/gastro_podcast.svg" />
+          </div>
+          <ion-card-header>
+            <ion-card-title>Podcast</ion-card-title>
+          </ion-card-header>
+        </ion-card>
+      </ion-col>
+      <ion-col size="6" size-md="3">
+        <ion-card class="card_home_contenido">
+          <div class="card-top">
+            <div class="arrow-box">
+              <ion-icon name="arrow-forward-outline"></ion-icon>
+            </div>
+          </div>
+          <div class="image-container">
+            <img alt="Interacciones" src="assets/images/gastro_calculadora.svg" />
+          </div>
+          <ion-card-header>
+            <ion-card-title>Calculadoras</ion-card-title>
+          </ion-card-header>
+        </ion-card>
+      </ion-col>
+
+
+
+    </ion-row>
+  </ion-grid>
+
+
+</ion-content>
+<ion-footer [translucent]="false">
+  <app-footer></app-footer>
+</ion-footer>

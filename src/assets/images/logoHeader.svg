@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="300" height="50" viewBox="0 0 300 50">
+  <defs>
+    <clipPath id="clip-iPhone_14_Pro_1">
+      <rect width="300" height="50"/>
+    </clipPath>
+  </defs>
+  <g id="iPhone_14_Pro_1" data-name="iPhone 14 Pro – 1" clip-path="url(#clip-iPhone_14_Pro_1)">
+    <text id="PLM_Gastroenterología" data-name="PLM Gastroenterología" transform="translate(12 34)" fill="#ff8da6" font-size="24" font-family="Gotham-Bold, Gotham" font-weight="700"><tspan x="0" y="0">PLM</tspan><tspan y="0" xml:space="preserve" font-family="Gotham-Medium, Gotham" font-weight="500"> Gastroenterología</tspan></text>
+  </g>
+</svg>

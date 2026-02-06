@@ -1,0 +1,31 @@
+ion-header {
+    border-bottom: 2px solid #F58DA6;
+    box-shadow: none;
+    background: white !important;
+
+    ion-toolbar {
+        --background: #ffffff;
+        --min-height: 10px; // 👈 REDUCE ALTURA
+        --padding-top: 0px;
+        --padding-bottom: 0px;
+    }
+}
+
+.logoPlmHead {
+    max-height: 35px; // 👈 Logo más pequeño
+    width: auto;
+}
+
+ion-icon {
+    color: #F58DA6;
+    font-size: 18px !important; // 👈 Iconos más pequeños
+    padding: 6px !important;
+    width: 18px;
+    height: 18px;
+    box-sizing: content-box;
+}
+
+// 👇 AGREGA ESTO - Padding del toolbar
+ion-toolbar {
+    padding: 8px 10px; // 👈 Menos padding
+}

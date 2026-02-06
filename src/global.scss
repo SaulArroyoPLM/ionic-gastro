@@ -1,0 +1,379 @@
+/*
+ * App Global CSS
+ * ----------------------------------------------------------------------------
+ * Put style rules here that you want to apply globally. These styles are for
+ * the entire app and not just one component. Additionally, this file can be
+ * used as an entry point to import other CSS/Sass files to be included in the
+ * output CSS.
+ * For more information on global stylesheets, visit the documentation:
+ * https://ionicframework.com/docs/layout/global-stylesheets
+ */
+
+/* Core CSS required for Ionic components to work properly */
+@import "@ionic/angular/css/core.css";
+
+/* Basic CSS for apps built with Ionic */
+@import "@ionic/angular/css/normalize.css";
+@import "@ionic/angular/css/structure.css";
+@import "@ionic/angular/css/typography.css";
+@import "@ionic/angular/css/display.css";
+
+/* Optional CSS utils that can be commented out */
+@import "@ionic/angular/css/padding.css";
+@import "@ionic/angular/css/float-elements.css";
+@import "@ionic/angular/css/text-alignment.css";
+@import "@ionic/angular/css/text-transformation.css";
+@import "@ionic/angular/css/flex-utils.css";
+
+/**
+ * Ionic Dark Mode
+ * -----------------------------------------------------
+ * For more info, please see:
+ * https://ionicframework.com/docs/theming/dark-mode
+ */
+
+/* @import "@ionic/angular/css/palettes/dark.always.css"; */
+/* @import "@ionic/angular/css/palettes/dark.class.css"; */
+@import '@ionic/angular/css/palettes/dark.system.css';
+
+
+// Sobrescribe el padding del footer en iOS
+ion-footer.footer-toolbar-padding ion-toolbar:last-of-type {
+    padding-bottom: 0 !important; // 👈 Elimina el padding del safe area
+}
+
+// O si quieres un padding personalizado:
+ion-footer.footer-toolbar-padding ion-toolbar:last-of-type {
+    padding-bottom: 10px !important; // 👈 Padding fijo
+}
+
+
+// Cards reutilizables en toda la app
+.card_home {
+    background-color: #ffe6f0;
+    border-radius: 8px;
+    box-shadow: none;
+    margin: 0;
+    height: 90%;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    padding: 10px;
+    overflow: hidden;
+
+    .card-top {
+        position: absolute;
+        top: 0px;
+        right: 0px;
+        z-index: 10;
+
+        .arrow-box {
+            width: 36px;
+            height: 36px;
+            background: white;
+            border: 1px solid #ffb6ce;
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.3s ease;
+
+            ion-icon {
+                color: #d1005d;
+                font-size: 20px;
+                transform: rotate(-45deg);
+            }
+        }
+    }
+
+    .image-container {
+        flex-grow: 1;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 80px;
+
+        img {
+            width: 85%;
+            max-width: 100px;
+            height: auto;
+            object-fit: contain;
+        }
+    }
+
+    ion-card-header {
+        padding: 16px 0;
+        text-align: center;
+        background: white;
+        margin: 0 -10px -10px -10px;
+        border-bottom-left-radius: 10px;
+        border-bottom-right-radius: 10px;
+        border: 1px solid #ffb6ce;
+
+        ion-card-title {
+            font-size: .8rem;
+            font-weight: 600;
+            color: #d1005d;
+            font-family: 'Montserrat', sans-serif;
+        }
+    }
+
+    &:hover .card-top .arrow-box {
+        background-color: #d1005d;
+
+        ion-icon {
+            color: white;
+        }
+    }
+}
+
+.card_home_secundary {
+    background-color: white;
+    border: 1px solid #ffb6ce;
+    border-radius: 10px;
+    box-shadow: none;
+    margin: 0;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    padding: 10px;
+    overflow: hidden;
+
+    .card-top {
+        position: absolute;
+        top: -1px;
+        right: -1px;
+        z-index: 10;
+
+        .arrow-box {
+            width: 36px;
+            height: 36px;
+            background: white;
+            border-left: 1px solid #ffb6ce;
+            border-bottom: 1px solid #ffb6ce;
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.3s ease;
+
+            ion-icon {
+                color: #d1005d;
+                font-size: 20px;
+                transform: rotate(-45deg);
+            }
+        }
+    }
+
+    .image-container {
+        flex-grow: 1;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 80px;
+
+        img {
+            width: 85%;
+            max-width: 90px;
+            height: auto;
+            object-fit: contain;
+        }
+    }
+
+    ion-card-header {
+        padding: 16px 0;
+        text-align: center;
+        background: white;
+       margin: 0 -10px -10px;
+        border-bottom-left-radius: 13px;
+        border-bottom-right-radius: 13px;
+        border-top: 2px solid #ffb6ce;
+
+        ion-card-title {
+            font-size: .8rem;
+            font-weight: 600;
+            color: #d1005d;
+            font-family: 'Montserrat', sans-serif;
+        }
+    }
+
+    &:hover .card-top .arrow-box {
+        background-color: #d1005d;
+
+        ion-icon {
+            color: white;
+        }
+    }
+}
+
+.card_home_contenido {
+    background-color: #EFFFF3;
+    border-radius: 10px;
+    box-shadow: none;
+    margin: 0;
+    height: 80%;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    padding: 10px;
+    overflow: hidden;
+
+    .card-top {
+        position: absolute;
+        top: 1px;
+        right: 1px;
+        z-index: 10;
+
+        .arrow-box {
+            width: 36px;
+            height: 36px;
+            background: #BADAC3;
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.3s ease;
+
+            ion-icon {
+                color: #70386A;
+                font-size: 20px;
+                transform: rotate(-45deg);
+            }
+        }
+    }
+
+    .image-container {
+        flex-grow: 1;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 75px;
+
+        img {
+            width: 85%;
+            max-width: 100px;
+            height: auto;
+            object-fit: contain;
+        }
+    }
+
+    ion-card-header {
+        padding: 16px 0;
+        text-align: center;
+        background: #BADAC3;
+         margin: 0 -10px -5px;
+        border-bottom-left-radius: 13px;
+        border-bottom-right-radius: 13px;
+        border-top: 2px solid #BADAC3;
+
+        ion-card-title {
+            font-size: 14px;
+            font-weight: 600;
+            color: #70386A;
+            font-family: 'Montserrat', sans-serif;
+        }
+    }
+
+    &:hover .card-top .arrow-box {
+        background-color: #d1005d;
+
+        ion-icon {
+            color: white;
+        }
+    }
+}
+
+.card_home_contenido_secundary {
+    background-color: #F7ECF2;
+    border-radius: 10px;
+    box-shadow: none;
+    margin: 0;
+    height: 80%;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    padding: 10px;
+    overflow: hidden;
+
+    .card-top {
+        position: absolute;
+        top: 1px;
+        right: 1px;
+        z-index: 10;
+
+        .arrow-box {
+            width: 36px;
+            height: 36px;
+            background: #F06384;
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.3s ease;
+
+            ion-icon {
+                color: white;
+                font-size: 20px;
+                transform: rotate(-45deg);
+            }
+        }
+    }
+
+    .image-container {
+        flex-grow: 1;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 80px;
+
+        img {
+            width: 85%;
+            max-width: 100px;
+            height: auto;
+            object-fit: contain;
+        }
+    }
+
+    ion-card-header {
+        padding: 16px 0;
+        text-align: center;
+        background: #F06384;
+        margin: 0 -10px -5px;
+        border-bottom-left-radius: 13px;
+        border-bottom-right-radius: 13px;
+        border-top: 2px solid #F06384;
+
+        ion-card-title {
+            font-size: 14px;
+            font-weight: 600;
+            color: #fff;
+            font-family: 'Montserrat', sans-serif;
+        }
+    }
+
+    &:hover .card-top .arrow-box {
+        background-color: #d1005d;
+
+        ion-icon {
+            color: white;
+        }
+    }
+}
+
+// Media queries para cards
+@media (max-width: 320px) {
+
+    .card_home,
+    .card_home_secundary,
+    .card_home_contenido,
+    .card_home_contenido_secundary {
+        ion-card-header {
+            padding: 10px 0;
+
+            ion-card-title {
+                font-size: .5rem;
+            }
+        }
+    }
+}
